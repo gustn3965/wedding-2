@@ -27,7 +27,7 @@ const CONFIG = {
   },
   "greeting": {
     "title": "소중한 분들을 초대합니다",
-    "content": "하망청첩장 업로드 시험용 샘플입니다.\n실제 결혼식이 아니에요."
+    "content": "수정 시험 성공!\n오전 2:12:45에 고쳤어요."
   },
   "accounts": {
     "groom": [
@@ -48,11 +48,11 @@ const CONFIG = {
     ]
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxyynh2a",
+    "hero": "images/hero/1.jpg?v=mxyypcob",
     "gallery": [
-      "images/gallery/1.jpg?v=mxyynh2a",
-      "images/gallery/2.jpg?v=mxyynh2a",
-      "images/gallery/3.jpg?v=mxyynh2a"
+      "images/gallery/1.jpg?v=mxyypcob",
+      "images/gallery/2.jpg?v=mxyypcob",
+      "images/gallery/3.jpg?v=mxyypcob"
     ]
   }
 };
