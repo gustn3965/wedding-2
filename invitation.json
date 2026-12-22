@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "revision": "mxz1xd07",
+  "revision": "mxz1yk6g",
   "form": {
-    "design": "popup",
-    "theme": "b",
+    "design": "petal",
+    "theme": "a",
     "accent": "",
     "useCurtain": true,
     "groom": {
@@ -23,7 +23,7 @@
       "motherDeceased": false
     },
     "date": "2027-05-15",
-    "time": "13:30",
+    "time": "14:00",
     "venue": "하망웨딩홀 \"본관\" <3층>",
     "hall": "그랜드홀",
     "address": "서울특별시 중구 세종대로 110",
@@ -31,7 +31,7 @@
     "mapKakao": "",
     "mapNaver": "",
     "greetingTitle": "초대합니다",
-    "greeting": "첫 줄 18:42:46\n둘째 줄 $& </script> \"따옴표\" 😊",
+    "greeting": "고친 인사말 18:42:46",
     "storyTitle": "우리의 이야기",
     "story": "우리가 만난 이야기",
     "accounts": {
