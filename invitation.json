@@ -1,6 +1,6 @@
 {
   "template": "simple-clean",
-  "revision": "mxyypcob",
+  "revision": "mxyyw49z",
   "galleryCount": 3,
   "form": {
     "groom": {
@@ -24,7 +24,7 @@
     "address": "서울특별시 중구 세종대로 110",
     "tel": "02-000-0000",
     "greetingTitle": "소중한 분들을 초대합니다",
-    "greeting": "수정 시험 성공!\n오전 2:12:45에 고쳤어요.",
+    "greeting": "수정 시험 성공!\n오전 2:18:00에 고쳤어요.",
     "accounts": {
       "groom": [
         {

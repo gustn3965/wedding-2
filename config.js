@@ -27,7 +27,7 @@ const CONFIG = {
   },
   "greeting": {
     "title": "소중한 분들을 초대합니다",
-    "content": "수정 시험 성공!\n오전 2:12:45에 고쳤어요."
+    "content": "수정 시험 성공!\n오전 2:18:00에 고쳤어요."
   },
   "accounts": {
     "groom": [
@@ -48,11 +48,11 @@ const CONFIG = {
     ]
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxyypcob",
+    "hero": "images/hero/1.jpg?v=mxyyw49z",
     "gallery": [
-      "images/gallery/1.jpg?v=mxyypcob",
-      "images/gallery/2.jpg?v=mxyypcob",
-      "images/gallery/3.jpg?v=mxyypcob"
+      "images/gallery/1.jpg?v=mxyyw49z",
+      "images/gallery/2.jpg?v=mxyyw49z",
+      "images/gallery/3.jpg?v=mxyyw49z"
     ]
   }
 };
