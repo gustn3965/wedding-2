@@ -1,179 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="format-detection" content="telephone=no">
-
-  <!-- Meta / OG tags - config.js 값으로 script에서 동적 설정 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>김하망 ♥ 이하망 결혼합니다</title>
+  <meta name="description" content="2027년 5월 15일 토요일 오후 1시 30분, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="김하망 ♥ 이하망 결혼합니다">
-  <meta property="og:description" content="2027년 5월 15일 토요일 오후 1시 하망웨딩홀">
+  <meta property="og:description" content="2027년 5월 15일 토요일 오후 1시 30분, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
   <meta property="og:url" content="https://gustn3965.github.io/wedding-2/">
-  <meta property="og:image" content="https://gustn3965.github.io/wedding-2/images/og/1.jpg?v=mxyyw49z">
+  <meta property="og:image" content="https://gustn3965.github.io/wedding-2/images/og/1.jpg?v=mxz1xd07">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta name="robots" content="noindex">
-  <meta name="description" content="2027년 5월 15일 토요일 오후 1시 하망웨딩홀">
-
-  <title>김하망 ♥ 이하망 결혼합니다</title>
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="assets/icon.svg?v=mxz1xd07" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css?v=mxyyw49z">
-  <script src="config.js?v=mxyyw49z"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="core.css?v=mxz1xd07">
+  <link rel="stylesheet" href="style.css?v=mxz1xd07">
 </head>
 <body>
-
-
-  <!-- ─── Toast Notification ─── -->
-  <div id="toast" class="toast" aria-live="polite"></div>
-
-  <!-- ─── Photo Viewer Modal ─── -->
-  <div id="photoModal" class="photo-modal" role="dialog" aria-modal="true" aria-label="사진 보기">
-    <button class="photo-modal__close" id="modalClose" aria-label="닫기">&times;</button>
-    <button class="photo-modal__nav photo-modal__nav--prev" id="modalPrev" aria-label="이전 사진">&#8249;</button>
-    <button class="photo-modal__nav photo-modal__nav--next" id="modalNext" aria-label="다음 사진">&#8250;</button>
-    <div class="photo-modal__container" id="modalContainer">
-      <img class="photo-modal__img" id="modalImg" src="" alt="사진" draggable="false">
-    </div>
-    <div class="photo-modal__counter" id="modalCounter"></div>
-  </div>
-
-  <!-- ─── Main Content ─── -->
-  <main id="mainContent" class="main-content">
-
-    <!-- Hero Section -->
-    <section class="section hero" id="hero">
-      <div class="hero__photo-wrap">
-        <img class="hero__photo" id="heroPhoto" src="" alt="웨딩 사진" loading="eager">
-      </div>
-      <div class="hero__content">
-        <h1 class="hero__names animate-item" data-animate="fade-up" id="heroNames"></h1>
-        <p class="hero__date animate-item" data-animate="fade-up" id="heroDate"></p>
-        <p class="hero__venue animate-item" data-animate="fade-up" id="heroVenue"></p>
-      </div>
-
-      <!-- Countdown -->
-      <div class="countdown animate-item" data-animate="fade-up" id="countdown">
-        <p class="countdown__label" id="countdownLabel"></p>
-        <div class="countdown__timer">
-          <div class="countdown__item">
-            <span class="countdown__number" id="countDays">0</span>
-            <span class="countdown__unit">일</span>
-          </div>
-          <div class="countdown__sep">:</div>
-          <div class="countdown__item">
-            <span class="countdown__number" id="countHours">0</span>
-            <span class="countdown__unit">시간</span>
-          </div>
-          <div class="countdown__sep">:</div>
-          <div class="countdown__item">
-            <span class="countdown__number" id="countMinutes">0</span>
-            <span class="countdown__unit">분</span>
-          </div>
-          <div class="countdown__sep">:</div>
-          <div class="countdown__item">
-            <span class="countdown__number" id="countSeconds">0</span>
-            <span class="countdown__unit">초</span>
+  <main>
+    <section class="open" id="open">
+      <div class="stage">
+        <header class="title">
+          <h1><span data-t="groom"></span><i>그리고</i><span data-t="bride"></span></h1>
+          <p><span data-t="date"></span> <span data-t="time"></span></p>
+          <p data-t="venue"></p>
+        </header>
+        <div class="book" aria-hidden="true">
+          <div class="ground"></div>
+          <div class="pop far"><i class="cut wood"></i></div>
+          <div class="pop hills"><i class="cut wood"></i></div>
+          <div class="pop arch"><i class="cut frame"></i><i class="cut frame-bloom"></i></div>
+          <div class="pop couple"><img data-hero alt=""></div>
+          <div class="pop front"><i class="cut grass"></i><i class="cut grass-bloom"></i></div>
+          <div class="wall">
+            <div class="sky"><b class="sun"></b><b class="cloud c1"></b><b class="cloud c2"></b></div>
+            <div class="cover">
+              <img data-hero alt="">
+              <strong><span data-t="groom"></span> ♥ <span data-t="bride"></span></strong>
+              <span data-t="dateDot"></span>
+            </div>
           </div>
         </div>
+        <p class="hint">위로 밀면 카드가 펼쳐져요</p>
       </div>
     </section>
 
-    <!-- Greeting Section -->
-    <section class="section greeting" id="greeting">
-      <div class="section__inner">
-        <h2 class="section__title animate-item" data-animate="fade-up" id="greetingTitle"></h2>
-        <div class="section__divider animate-item" data-animate="fade-in"></div>
-        <p class="greeting__text animate-item" data-animate="fade-up" id="greetingContent"></p>
-        <div class="greeting__parents animate-item" data-animate="fade-up" id="greetingParents"></div>
-      </div>
+    <section class="letter" data-in>
+      <h2 data-t="greetingTitle"></h2>
+      <p data-t="greeting"></p>
+      <div class="parents" data-parents></div>
     </section>
 
-
-    <!-- Gallery Section -->
-    <section class="section gallery" id="gallery">
-      <div class="section__inner">
-        <h2 class="section__title animate-item" data-animate="fade-up">갤러리</h2>
-        <div class="section__divider animate-item" data-animate="fade-in"></div>
-        <div class="gallery__grid" id="galleryGrid"></div>
-      </div>
+    <section class="story" data-if="story" data-in>
+      <h2 data-t="storyTitle"></h2>
+      <div class="duo" data-story-photos></div>
+      <p data-t="story"></p>
     </section>
 
-    <!-- Location Section -->
-    <section class="section location" id="location">
-      <div class="section__inner">
-        <h2 class="section__title animate-item" data-animate="fade-up">오시는 길</h2>
-        <div class="section__divider animate-item" data-animate="fade-in"></div>
-        <div class="location__info animate-item" data-animate="fade-up">
-          <p class="location__venue" id="locationVenue"></p>
-          <p class="location__hall" id="locationHall"></p>
-          <p class="location__address" id="locationAddress"></p>
-          <p class="location__tel" id="locationTel"></p>
-        </div>
-        <button class="btn btn--text location__copy animate-item" data-animate="fade-up" id="copyAddressBtn">주소 복사</button>
-        <div class="location__links animate-item" data-animate="fade-up">
-          <a class="btn btn--outline" id="kakaoMapBtn" href="#" target="_blank" rel="noopener">카카오맵</a>
-          <a class="btn btn--outline" id="naverMapBtn" href="#" target="_blank" rel="noopener">네이버지도</a>
-        </div>
-      </div>
+    <section class="photos" data-if="gallery">
+      <h2>우리의 순간들</h2>
+      <div class="pile" id="pile"></div>
+      <p class="tip">사진을 옆으로 넘겨보세요</p>
     </section>
 
-    <!-- Calendar Actions -->
-    <section class="section calendar-section" id="calendarSection">
-      <div class="section__inner">
-        <h2 class="section__title animate-item" data-animate="fade-up">예식 일시</h2>
-        <div class="section__divider animate-item" data-animate="fade-in"></div>
-        <div class="calendar animate-item" data-animate="fade-up" id="calendarGrid"></div>
-        <div class="calendar-actions animate-item" data-animate="fade-up">
-          <a class="btn btn--outline" id="googleCalBtn" href="#" target="_blank" rel="noopener">Google 캘린더</a>
-          <button class="btn btn--outline" id="icsDownloadBtn">Apple 캘린더</button>
-        </div>
-      </div>
+    <section class="when" data-in>
+      <div class="month"><strong><span data-t="month"></span>월</strong><span data-t="ddayLine"></span></div>
+      <div data-calendar></div>
+      <p class="clock"><span data-t="week"></span> <span data-t="time"></span></p>
+      <button class="btn" type="button" data-save>내 캘린더에 저장</button>
     </section>
 
-    <!-- Account Section (축의금) -->
-    <section class="section account" id="account">
-      <div class="section__inner">
-        <h2 class="section__title animate-item" data-animate="fade-up">마음 전하실 곳</h2>
-        <div class="section__divider animate-item" data-animate="fade-in"></div>
-        <p class="account__desc animate-item" data-animate="fade-up">축하의 마음을 담아 축의금을 전달해 보세요.</p>
-
-        <!-- Groom Accounts -->
-        <div class="accordion animate-item" data-animate="fade-up">
-          <button class="accordion__trigger" id="groomAccordion" aria-expanded="false">
-            <span>신랑측 계좌번호</span>
-            <span class="accordion__arrow">&#8964;</span>
-          </button>
-          <div class="accordion__panel" id="groomAccordionPanel">
-            <div class="accordion__panel-inner" id="groomAccountList"></div>
-          </div>
-        </div>
-
-        <!-- Bride Accounts -->
-        <div class="accordion animate-item" data-animate="fade-up">
-          <button class="accordion__trigger" id="brideAccordion" aria-expanded="false">
-            <span>신부측 계좌번호</span>
-            <span class="accordion__arrow">&#8964;</span>
-          </button>
-          <div class="accordion__panel" id="brideAccordionPanel">
-            <div class="accordion__panel-inner" id="brideAccountList"></div>
-          </div>
-        </div>
-      </div>
+    <section class="where" data-in>
+      <h2>오시는 길</h2>
+      <p class="venue"><strong data-t="venue"></strong> <span data-t="hall"></span></p>
+      <p data-t="address"></p>
+      <p data-t="tel"></p>
+      <div class="map" data-place-photo></div>
+      <div class="row"><a class="btn" data-map="kakao">카카오맵</a><a class="btn" data-map="naver">네이버지도</a><button class="btn" type="button" data-copy-address>주소 복사</button></div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <p class="footer__text" id="footerText"></p>
-    </footer>
-
+    <section class="gift" data-if="accounts">
+      <h2>마음 전하실 곳</h2>
+      <details class="env"><summary><span>신랑측에게</span></summary><div data-accounts="groom"></div></details>
+      <details class="env"><summary><span>신부측에게</span></summary><div data-accounts="bride"></div></details>
+    </section>
+    <footer><img data-hero alt=""><p>와 주셔서 고맙습니다</p><p class="en" data-t="namesEn"></p></footer>
   </main>
-
-  <script src="script.js?v=mxyyw49z"></script>
+  <script src="config.js?v=mxz1xd07"></script>
+  <script src="core.js?v=mxz1xd07"></script>
+  <script src="app.js?v=mxz1xd07"></script>
 </body>
 </html>

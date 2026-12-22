@@ -1,6 +1,10 @@
 const CONFIG = {
+  "theme": "b",
+  "accent": "",
+  "useCurtain": true,
   "groom": {
     "name": "김하망",
+    "nameEn": "Kim Hamang",
     "father": "김아빠",
     "mother": "김엄마",
     "fatherDeceased": false,
@@ -8,16 +12,17 @@ const CONFIG = {
   },
   "bride": {
     "name": "이하망",
+    "nameEn": "",
     "father": "이아빠",
     "mother": "이엄마",
-    "fatherDeceased": false,
+    "fatherDeceased": true,
     "motherDeceased": false
   },
   "wedding": {
     "date": "2027-05-15",
-    "time": "13:00",
-    "venue": "하망웨딩홀",
-    "hall": "3층 그랜드홀",
+    "time": "13:30",
+    "venue": "하망웨딩홀 \"본관\" <3층>",
+    "hall": "그랜드홀",
     "address": "서울특별시 중구 세종대로 110",
     "tel": "02-000-0000",
     "mapLinks": {
@@ -26,8 +31,12 @@ const CONFIG = {
     }
   },
   "greeting": {
-    "title": "소중한 분들을 초대합니다",
-    "content": "수정 시험 성공!\n오전 2:18:00에 고쳤어요."
+    "title": "초대합니다",
+    "content": "첫 줄 18:42:46\n둘째 줄 $& </script> \"따옴표\" 😊"
+  },
+  "story": {
+    "title": "우리의 이야기",
+    "content": "우리가 만난 이야기"
   },
   "accounts": {
     "groom": [
@@ -38,21 +47,26 @@ const CONFIG = {
         "number": "000-0000-0000"
       }
     ],
-    "bride": [
-      {
-        "role": "신부",
-        "name": "이하망",
-        "bank": "하망은행",
-        "number": "000-0000-0000"
-      }
-    ]
+    "bride": []
+  },
+  "meta": {
+    "title": "김하망 ♥ 이하망 결혼합니다",
+    "description": "2027년 5월 15일 토요일 오후 1시 30분, 하망웨딩홀 \"본관\" <3층>"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxyyw49z",
+    "hero": "images/hero/1.jpg?v=mxz1xd07",
+    "groom": "images/hero/1.jpg?v=mxz1xd07",
+    "bride": "images/hero/1.jpg?v=mxz1xd07",
+    "location": "images/location/1.jpg?v=mxz1xd07",
+    "story": [
+      "images/story/1.jpg?v=mxz1xd07",
+      "images/story/2.jpg?v=mxz1xd07"
+    ],
     "gallery": [
-      "images/gallery/1.jpg?v=mxyyw49z",
-      "images/gallery/2.jpg?v=mxyyw49z",
-      "images/gallery/3.jpg?v=mxyyw49z"
+      "images/gallery/1.jpg?v=mxz1xd07",
+      "images/gallery/2.jpg?v=mxz1xd07",
+      "images/gallery/3.jpg?v=mxz1xd07",
+      "images/gallery/4.jpg?v=mxz1xd07"
     ]
   }
 };

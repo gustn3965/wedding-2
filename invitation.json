@@ -1,10 +1,14 @@
 {
-  "template": "simple-clean",
-  "revision": "mxyyw49z",
-  "galleryCount": 3,
+  "version": 2,
+  "revision": "mxz1xd07",
   "form": {
+    "design": "popup",
+    "theme": "b",
+    "accent": "",
+    "useCurtain": true,
     "groom": {
       "name": "김하망",
+      "nameEn": "Kim Hamang",
       "father": "김아빠",
       "mother": "김엄마",
       "fatherDeceased": false,
@@ -12,19 +16,24 @@
     },
     "bride": {
       "name": "이하망",
+      "nameEn": "",
       "father": "이아빠",
       "mother": "이엄마",
-      "fatherDeceased": false,
+      "fatherDeceased": true,
       "motherDeceased": false
     },
     "date": "2027-05-15",
-    "time": "13:00",
-    "venue": "하망웨딩홀",
-    "hall": "3층 그랜드홀",
+    "time": "13:30",
+    "venue": "하망웨딩홀 \"본관\" <3층>",
+    "hall": "그랜드홀",
     "address": "서울특별시 중구 세종대로 110",
     "tel": "02-000-0000",
-    "greetingTitle": "소중한 분들을 초대합니다",
-    "greeting": "수정 시험 성공!\n오전 2:18:00에 고쳤어요.",
+    "mapKakao": "",
+    "mapNaver": "",
+    "greetingTitle": "초대합니다",
+    "greeting": "첫 줄 18:42:46\n둘째 줄 $& </script> \"따옴표\" 😊",
+    "storyTitle": "우리의 이야기",
+    "story": "우리가 만난 이야기",
     "accounts": {
       "groom": [
         {
@@ -34,14 +43,9 @@
           "number": "000-0000-0000"
         }
       ],
-      "bride": [
-        {
-          "role": "신부",
-          "name": "이하망",
-          "bank": "하망은행",
-          "number": "000-0000-0000"
-        }
-      ]
-    }
+      "bride": []
+    },
+    "metaTitle": "",
+    "metaDesc": ""
   }
 }
