@@ -1,0 +1,47 @@
+{
+  "template": "simple-clean",
+  "revision": "mxyynh2a",
+  "galleryCount": 3,
+  "form": {
+    "groom": {
+      "name": "김하망",
+      "father": "김아빠",
+      "mother": "김엄마",
+      "fatherDeceased": false,
+      "motherDeceased": false
+    },
+    "bride": {
+      "name": "이하망",
+      "father": "이아빠",
+      "mother": "이엄마",
+      "fatherDeceased": false,
+      "motherDeceased": false
+    },
+    "date": "2027-05-15",
+    "time": "13:00",
+    "venue": "하망웨딩홀",
+    "hall": "3층 그랜드홀",
+    "address": "서울특별시 중구 세종대로 110",
+    "tel": "02-000-0000",
+    "greetingTitle": "소중한 분들을 초대합니다",
+    "greeting": "하망청첩장 업로드 시험용 샘플입니다.\n실제 결혼식이 아니에요.",
+    "accounts": {
+      "groom": [
+        {
+          "role": "신랑",
+          "name": "김하망",
+          "bank": "하망은행",
+          "number": "000-0000-0000"
+        }
+      ],
+      "bride": [
+        {
+          "role": "신부",
+          "name": "이하망",
+          "bank": "하망은행",
+          "number": "000-0000-0000"
+        }
+      ]
+    }
+  }
+}
