@@ -1,5 +1,5 @@
 const CONFIG = {
-  "theme": "b",
+  "theme": "a",
   "accent": "",
   "useCurtain": true,
   "groom": {
@@ -20,7 +20,7 @@ const CONFIG = {
   },
   "wedding": {
     "date": "2027-05-15",
-    "time": "13:30",
+    "time": "14:00",
     "venue": "하망웨딩홀 \"본관\" <3층>",
     "hall": "그랜드홀",
     "address": "서울특별시 중구 세종대로 110",
@@ -32,7 +32,7 @@ const CONFIG = {
   },
   "greeting": {
     "title": "초대합니다",
-    "content": "첫 줄 18:52:36\n둘째 줄 $& </script> \"따옴표\" 😊"
+    "content": "고친 인사말 18:52:36"
   },
   "story": {
     "title": "우리의 이야기",
@@ -51,22 +51,21 @@ const CONFIG = {
   },
   "meta": {
     "title": "김하망 ♥ 이하망 결혼합니다",
-    "description": "2027년 5월 15일 토요일 오후 1시 30분, 하망웨딩홀 \"본관\" <3층>"
+    "description": "2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 \"본관\" <3층>"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxz2a0jh",
-    "groom": "images/hero/1.jpg?v=mxz2a0jh",
-    "bride": "images/hero/1.jpg?v=mxz2a0jh",
-    "location": "images/location/1.jpg?v=mxz2a0jh",
+    "hero": "images/hero/1.jpg?v=mxz2bc0c",
+    "groom": "images/hero/1.jpg?v=mxz2bc0c",
+    "bride": "images/hero/1.jpg?v=mxz2bc0c",
+    "location": "images/location/1.jpg?v=mxz2bc0c",
     "story": [
-      "images/story/1.jpg?v=mxz2a0jh",
-      "images/story/2.jpg?v=mxz2a0jh"
+      "images/story/1.jpg?v=mxz2bc0c",
+      "images/story/2.jpg?v=mxz2bc0c"
     ],
     "gallery": [
-      "images/gallery/1.jpg?v=mxz2a0jh",
-      "images/gallery/2.jpg?v=mxz2a0jh",
-      "images/gallery/3.jpg?v=mxz2a0jh",
-      "images/gallery/4.jpg?v=mxz2a0jh"
+      "images/gallery/1.jpg?v=mxz2bc0c",
+      "images/gallery/2.jpg?v=mxz2bc0c",
+      "images/gallery/3.jpg?v=mxz2bc0c"
     ]
   }
 };
