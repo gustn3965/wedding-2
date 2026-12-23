@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "revision": "mxzuqyp5",
+  "revision": "my0pzye6",
   "form": {
-    "design": "petal",
+    "design": "snow",
     "theme": "a",
     "accent": "",
     "useCurtain": true,
     "groom": {
-      "name": "망",
+      "name": "둥이",
       "nameEn": "Kim Hamang",
       "father": "김아빠",
       "mother": "김엄마",
@@ -29,7 +29,7 @@
       "child": ""
     },
     "deceasedMark": "hanja",
-    "date": "2027-05-15",
+    "date": "2027-06-18",
     "time": "14:00",
     "venue": "하망웨딩홀 \"본관\" <3층>",
     "hall": "그랜드홀",
@@ -38,7 +38,7 @@
     "mapKakao": "",
     "mapNaver": "",
     "greetingTitle": "초대합니다",
-    "greeting": "고친 인사말 18:52:36",
+    "greeting": "고친 인사말 18:52:36\n\n정말 감사합니다 축하해요",
     "storyTitle": "우리의 이야기",
     "story": "우리가 만난 이야기",
     "accounts": {
@@ -46,11 +46,18 @@
         {
           "role": "신랑",
           "name": "김하망",
-          "bank": "하망은행",
+          "bank": "신한",
           "number": "123-0000-0000"
         }
       ],
-      "bride": []
+      "bride": [
+        {
+          "role": "신부",
+          "name": "하",
+          "bank": "",
+          "number": ""
+        }
+      ]
     },
     "metaTitle": "",
     "metaDesc": ""

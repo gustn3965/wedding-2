@@ -3,7 +3,7 @@ const CONFIG = {
   "accent": "",
   "useCurtain": true,
   "groom": {
-    "name": "망",
+    "name": "둥이",
     "nameEn": "Kim Hamang",
     "father": "김아빠",
     "mother": "김엄마",
@@ -26,7 +26,7 @@ const CONFIG = {
   },
   "deceasedMark": "hanja",
   "wedding": {
-    "date": "2027-05-15",
+    "date": "2027-06-18",
     "time": "14:00",
     "venue": "하망웨딩홀 \"본관\" <3층>",
     "hall": "그랜드홀",
@@ -39,7 +39,7 @@ const CONFIG = {
   },
   "greeting": {
     "title": "초대합니다",
-    "content": "고친 인사말 18:52:36"
+    "content": "고친 인사말 18:52:36\n\n정말 감사합니다 축하해요"
   },
   "story": {
     "title": "우리의 이야기",
@@ -50,29 +50,30 @@ const CONFIG = {
       {
         "role": "신랑",
         "name": "김하망",
-        "bank": "하망은행",
+        "bank": "신한",
         "number": "123-0000-0000"
       }
     ],
     "bride": []
   },
   "meta": {
-    "title": "망 ♥ 하 결혼합니다",
-    "description": "2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 \"본관\" <3층>"
+    "title": "둥이 ♥ 하 결혼합니다",
+    "description": "2027년 6월 18일 금요일 오후 2시, 하망웨딩홀 \"본관\" <3층>"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxzuqyp5",
-    "groom": "images/hero/1.jpg?v=mxzuqyp5",
-    "bride": "images/hero/1.jpg?v=mxzuqyp5",
-    "location": "images/location/1.jpg?v=mxzuqyp5",
+    "hero": "images/hero/1.jpg?v=my0pzye6",
+    "groom": "images/hero/1.jpg?v=my0pzye6",
+    "bride": "images/hero/1.jpg?v=my0pzye6",
+    "location": "images/location/1.jpg?v=my0pzye6",
     "story": [
-      "images/story/1.jpg?v=mxzuqyp5",
-      "images/story/2.jpg?v=mxzuqyp5"
+      "images/story/1.jpg?v=my0pzye6",
+      "images/story/2.jpg?v=my0pzye6"
     ],
     "gallery": [
-      "images/gallery/1.jpg?v=mxzuqyp5",
-      "images/gallery/2.jpg?v=mxzuqyp5",
-      "images/gallery/3.jpg?v=mxzuqyp5"
+      "images/gallery/1.jpg?v=my0pzye6",
+      "images/gallery/2.jpg?v=my0pzye6",
+      "images/gallery/3.jpg?v=my0pzye6",
+      "images/gallery/4.jpg?v=my0pzye6"
     ]
   }
 };

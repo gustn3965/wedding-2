@@ -4,35 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
-  <title>망 ♥ 하 결혼합니다</title>
-  <meta name="description" content="2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
+  <title>둥이 ♥ 하 결혼합니다</title>
+  <meta name="description" content="2027년 6월 18일 금요일 오후 2시, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="망 ♥ 하 결혼합니다">
-  <meta property="og:description" content="2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
+  <meta property="og:title" content="둥이 ♥ 하 결혼합니다">
+  <meta property="og:description" content="2027년 6월 18일 금요일 오후 2시, 하망웨딩홀 &#34;본관&#34; &#60;3층&#62;">
   <meta property="og:url" content="https://gustn3965.github.io/wedding-2/">
-  <meta property="og:image" content="https://gustn3965.github.io/wedding-2/images/og/1.jpg?v=mxzuqyp5">
+  <meta property="og:image" content="https://gustn3965.github.io/wedding-2/images/og/1.jpg?v=my0pzye6">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <link rel="icon" href="assets/icon.svg?v=mxzuqyp5" type="image/svg+xml">
+  <link rel="icon" href="assets/icon.png?v=my0pzye6" type="image/png">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Noto+Serif+KR:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="core.css?v=mxzuqyp5">
-  <link rel="stylesheet" href="style.css?v=mxzuqyp5">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Ballet:opsz@16..72&display=swap">
+  <link rel="stylesheet" href="core.css?v=my0pzye6">
+  <link rel="stylesheet" href="style.css?v=my0pzye6">
 </head>
 <body>
   <main>
-    <section class="open" id="open"><div class="scene"><img data-hero alt="신랑 신부"></div><canvas class="petals" id="petals" aria-hidden="true"></canvas>
-      <div class="sheet"><h1><span data-t="groom"></span><i>&amp;</i><span data-t="bride"></span></h1><p class="info"><span data-t="date"></span><br><span data-t="time"></span><br><span data-t="venue"></span></p><div class="count" id="count" role="timer" aria-label="예식까지 남은 시간"></div></div></section>
-    <section class="greet" data-in><h2 data-t="greetingTitle"></h2><p data-t="greeting"></p><div class="parents" data-parents></div></section>
+    <canvas class="falling" id="falling" aria-hidden="true"></canvas>
+    <section class="open" id="open">
+      <i class="flake f1" aria-hidden="true"></i><i class="flake f2" aria-hidden="true"></i><i class="flake f3" aria-hidden="true"></i>
+      <div class="frame rise"><img data-hero alt="신랑 신부"><i class="lace" aria-hidden="true"></i></div>
+      <p class="write title" aria-hidden="true">First Snow</p>
+      <h1 class="rise"><span data-t="groom"></span><i>&amp;</i><span data-t="bride"></span></h1>
+      <p class="info rise"><span data-t="date"></span> <span data-t="time"></span><br><span data-t="venue"></span> <span data-t="hall"></span></p>
+    </section>
+    <section class="greet" data-in><i class="flake" aria-hidden="true"></i><h2 data-t="greetingTitle"></h2><p data-t="greeting"></p><div class="parents" data-parents></div></section>
     <section class="story" data-if="story" data-in><h2 data-t="storyTitle"></h2><div class="duo" data-story-photos></div><p data-t="story"></p></section>
     <section class="photos" data-if="gallery"><h2>함께한 날들</h2><div class="album" id="album"></div></section>
-    <section class="when" data-in><h2>예식 날짜</h2><p class="day"><strong data-t="date"></strong><span data-t="time"></span></p><div data-calendar></div><p class="left" data-t="ddayLine"></p><button class="btn" type="button" data-save>내 캘린더에 저장</button></section>
+    <section class="when" data-in><i class="flake" aria-hidden="true"></i><h2>예식 날짜</h2><p class="day"><strong data-t="date"></strong><span data-t="time"></span></p><div data-calendar></div><p class="left" data-t="ddayLine"></p><button class="btn" type="button" data-save>내 캘린더에 저장</button></section>
     <section class="where" data-in><h2>오시는 길</h2><p class="venue"><strong data-t="venue"></strong><span data-t="hall"></span></p><p data-t="address"></p><p data-t="tel"></p><div class="map" data-place-photo></div><div class="row"><a class="btn" data-map="kakao">카카오맵</a><a class="btn" data-map="naver">네이버지도</a><button class="btn" type="button" data-copy-address>주소 복사</button></div></section>
     <section class="gift" data-if="accounts" data-in><h2>마음 전하실 곳</h2><details><summary>신랑측 계좌</summary><div data-accounts="groom"></div></details><details><summary>신부측 계좌</summary><div data-accounts="bride"></div></details></section>
-    <footer><p><span data-t="groom"></span> · <span data-t="bride"></span></p><p class="en" data-t="namesEn"></p></footer>
+    <footer><i class="flake" aria-hidden="true"></i><p><span data-t="groom"></span> &amp; <span data-t="bride"></span></p><p class="en" data-t="namesEn"></p></footer>
   </main>
-  <script src="config.js?v=mxzuqyp5"></script>
-  <script src="core.js?v=mxzuqyp5"></script>
-  <script src="app.js?v=mxzuqyp5"></script>
+  <script src="config.js?v=my0pzye6"></script>
+  <script src="core.js?v=my0pzye6"></script>
+  <script src="app.js?v=my0pzye6"></script>
 </body>
 </html>

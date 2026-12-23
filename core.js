@@ -44,6 +44,9 @@ const W = (() => {
     year: y, month: m, day: d, week: `${week}요일`, time: timeText,
     date: `${y}년 ${m}월 ${d}일 ${week}요일`,
     dateDot: `${y}. ${m}. ${d}`,
+    datePad: `${y}. ${String(m).padStart(2, '0')}. ${String(d).padStart(2, '0')}`,
+    weekEn: ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'][new Date(y, m - 1, d).getDay()],
+    timeEn: `${h % 12 || 12}${min ? `:${String(min).padStart(2, '0')}` : ''} ${h < 12 ? 'AM' : 'PM'}`,
     dday: left > 0 ? `D-${left}` : left === 0 ? 'D-DAY' : `D+${-left}`,
     ddayLine: left > 0 ? `${left}일 남았어요` : left === 0 ? '바로 오늘이에요' : '함께해 주셔서 고맙습니다',
     venue: wedding.venue, hall: wedding.hall, address: wedding.address, tel: wedding.tel,
@@ -253,14 +256,62 @@ const W = (() => {
   }
 
   /** 저절로 열리는 장면: first 뒤에, 대표 사진이 준비되면(늦어도 3.5초) html에 go를 붙인다. cover를 누르면 바로 연다 */
-  async function openWhen(first, cover) {
+  async function openWhen(first, cover, start = () => {}) {
     if (still) return;
-    const go = () => root.classList.add('go');
+    const go = () => { if (!root.classList.contains('go')) { root.classList.add('go'); start(); } };
     cover.onclick = go;
     const pause = (ms) => new Promise((r) => { setTimeout(r, ms); });
     await Promise.all([first(pause), Promise.race([$('[data-hero]').decode().catch(() => {}), pause(3500)])]);
     go();
   }
 
-  return { openWhen, $, $$, el, at, calm, still, clamp, part, text, images, photo, placePhoto, calendar, accountList, parents, saveCalendar, copy, onScroll, reveal, fill };
+  /** 캔버스를 화면 밀도에 맞춘다 */
+  function fit(canvas) {
+    const dpr = Math.min(2, devicePixelRatio);
+    const [w, h] = [canvas.clientWidth, canvas.clientHeight];
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    const ctx = canvas.getContext('2d');
+    ctx.scale(dpr, dpr);
+    return { ctx, w, h };
+  }
+  /**
+   * 화면에 붙인 캔버스에서 끝까지 흩날린다(낙엽, 눈). make()가 하나의 성질을 정한다:
+   * img, size, speed(초당 px), drift(옆으로), sway(흔들림 폭), turn(도는 빠르기), flip(뒤집히는 빠르기, 0이면 안 뒤집힘), depth(스크롤을 따라가는 정도), alpha
+   */
+  function fall(canvas, count, make) {
+    if (calm) return;
+    let { ctx, w, h } = fit(canvas);
+    const born = () => ({ depth: 0.4, alpha: 1, ...make(), x: Math.random(), y: Math.random() * (h + 120) - 60, phase: Math.random() * 7 });
+    const list = Array.from({ length: count }, born);
+    let last = performance.now();
+    let from = scrollY;
+    addEventListener('resize', () => { if (w !== canvas.clientWidth) ({ ctx, w, h } = fit(canvas)); });
+    const frame = (now) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      const t = now / 1000;
+      const moved = scrollY - from;
+      last = now;
+      from = scrollY;
+      ctx.clearRect(0, 0, w, h);
+      list.forEach((p) => {
+        const span = h + p.size * 2;
+        p.y += p.speed * dt - moved * p.depth;
+        p.y = ((((p.y + p.size) % span) + span) % span) - p.size; // 아래로 나가면 위에서, 위로 나가면 아래에서 다시
+        p.x = (p.x + (p.drift * dt) / w + 1) % 1;
+        const angle = p.phase + t * p.turn;
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.translate(p.x * (w + p.size * 2) - p.size + Math.sin(t * 0.9 + p.phase) * p.sway, p.y);
+        ctx.rotate(angle);
+        if (p.flip) ctx.scale(1, 0.3 + 0.7 * Math.abs(Math.cos(t * p.flip + p.phase)));
+        ctx.drawImage(p.img, -p.size / 2, -p.size / 2, p.size, p.size);
+        ctx.restore();
+      });
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+
+  return { openWhen, fit, fall, $, $$, el, at, calm, still, clamp, part, text, images, photo, placePhoto, calendar, accountList, parents, saveCalendar, copy, onScroll, reveal, fill };
 })();
