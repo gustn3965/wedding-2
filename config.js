@@ -3,21 +3,28 @@ const CONFIG = {
   "accent": "",
   "useCurtain": true,
   "groom": {
-    "name": "김하망",
+    "name": "망",
     "nameEn": "Kim Hamang",
     "father": "김아빠",
     "mother": "김엄마",
     "fatherDeceased": false,
-    "motherDeceased": false
+    "motherDeceased": false,
+    "family": "parents",
+    "host": "",
+    "child": ""
   },
   "bride": {
-    "name": "이하망",
+    "name": "하",
     "nameEn": "",
     "father": "이아빠",
-    "mother": "이엄마",
-    "fatherDeceased": true,
-    "motherDeceased": false
+    "mother": "",
+    "fatherDeceased": false,
+    "motherDeceased": false,
+    "family": "parents",
+    "host": "",
+    "child": ""
   },
+  "deceasedMark": "hanja",
   "wedding": {
     "date": "2027-05-15",
     "time": "14:00",
@@ -44,28 +51,28 @@ const CONFIG = {
         "role": "신랑",
         "name": "김하망",
         "bank": "하망은행",
-        "number": "000-0000-0000"
+        "number": "123-0000-0000"
       }
     ],
     "bride": []
   },
   "meta": {
-    "title": "김하망 ♥ 이하망 결혼합니다",
+    "title": "망 ♥ 하 결혼합니다",
     "description": "2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 \"본관\" <3층>"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxz2bc0c",
-    "groom": "images/hero/1.jpg?v=mxz2bc0c",
-    "bride": "images/hero/1.jpg?v=mxz2bc0c",
-    "location": "images/location/1.jpg?v=mxz2bc0c",
+    "hero": "images/hero/1.jpg?v=mxzubbge",
+    "groom": "images/hero/1.jpg?v=mxzubbge",
+    "bride": "images/hero/1.jpg?v=mxzubbge",
+    "location": "images/location/1.jpg?v=mxzubbge",
     "story": [
-      "images/story/1.jpg?v=mxz2bc0c",
-      "images/story/2.jpg?v=mxz2bc0c"
+      "images/story/1.jpg?v=mxzubbge",
+      "images/story/2.jpg?v=mxzubbge"
     ],
     "gallery": [
-      "images/gallery/1.jpg?v=mxz2bc0c",
-      "images/gallery/2.jpg?v=mxz2bc0c",
-      "images/gallery/3.jpg?v=mxz2bc0c"
+      "images/gallery/1.jpg?v=mxzubbge",
+      "images/gallery/2.jpg?v=mxzubbge",
+      "images/gallery/3.jpg?v=mxzubbge"
     ]
   }
 };

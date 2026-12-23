@@ -11,7 +11,7 @@ const W = (() => {
   };
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   /** 여는 장면 없이 바로 펼쳐 둔 상태로 보여줄지 */
-  const still = calm || CONFIG.useCurtain === false;
+  const still = calm || CONFIG.useCurtain === false || /[?&]ready/.test(location.search); // ready: 편집기에서 고치는 중
   document.documentElement.classList.toggle('still', still);
   // 분위기 색과 강조색. 고른 강조색이 바탕(--on)과 비슷하면 글씨가 안 보이므로 읽힐 때까지만 조절한다
   const root = document.documentElement;
@@ -75,14 +75,30 @@ const W = (() => {
   }
 
   function parents(box) {
-    [[groom, '아들'], [bride, '딸']].forEach(([p, child]) => {
+    [[groom, '신랑', '아들'], [bride, '신부', '딸']].forEach(([p, title, child]) => {
       const row = el('p');
-      const names = [[p.father, p.fatherDeceased], [p.mother, p.motherDeceased]].filter(([n]) => n)
-        .map(([n, gone]) => (gone ? `故 ${n}` : n)).join(' · ');
-      if (names) row.append(el('span', '', `${names}의 ${child} `));
-      row.append(el('b', '', p.name));
+      const lead = el('span');
+      const list = { host: [[p.host]], none: [] }[p.family] || [[p.father, p.fatherDeceased], [p.mother, p.motherDeceased]];
+      const people = list.filter(([n]) => n);
+      people.forEach(([n, gone], i) => {
+        if (i) lead.append(' · ');
+        if (gone) lead.append(deceased(), ' ');
+        lead.append(n);
+      });
+      lead.append(people.length ? `의 ${p.child || child} ` : `${title} `);
+      row.append(lead, el('b', '', p.name));
       box.append(row);
     });
+  }
+  /** 고인 표시: 故 글자나 국화 그림. 꽃 글자는 폰에 따라 네모로 깨져서 그림으로 그린다 */
+  function deceased() {
+    if (CONFIG.deceasedMark !== 'flower') return '故';
+    const mark = el('span', 'mum');
+    mark.setAttribute('role', 'img');
+    mark.setAttribute('aria-label', '고인');
+    const petals = (n, r, size) => Array.from({ length: n }, (_, i) => `<ellipse cy="${-r}" rx="${size}" ry="${r * 0.62}" transform="rotate(${(360 / n) * i})"/>`).join('');
+    mark.innerHTML = `<svg viewBox="-12 -12 24 24" aria-hidden="true"><g fill="#fff" stroke="#7a7464" stroke-width=".9">${petals(11, 6.8, 2.2)}${petals(7, 3.4, 1.6)}</g><circle r="2.2" fill="#e3bd4e"/></svg>`;
+    return mark;
   }
 
   function calendar(box) {
@@ -180,17 +196,28 @@ const W = (() => {
 
   /** 길게 늘인 칸을 지나가는 정도를 0~1로 알려준다 */
   function onScroll(target, draw) {
-    let queued = false;
-    const run = () => {
-      queued = false;
+    // 폰 주소창이 접히면 innerHeight가 바뀌어 장면이 튄다. 화면에 붙어 있는 칸이 있으면 그 높이로 잰다
+    const pinned = [...target.children].find((n) => getComputedStyle(n).position === 'sticky');
+    let now = null;
+    let last = 0;
+    let running = false;
+    // 빠르게 넘겨도 장면이 건너뛰지 않게 스크롤을 짧게 뒤따라간다
+    const run = (time) => {
       const r = target.getBoundingClientRect();
-      if (r.bottom < -200 || r.top > innerHeight + 200) return;
-      draw(clamp(-r.top / Math.max(1, r.height - innerHeight)), r);
+      const to = clamp(-r.top / Math.max(1, r.height - (pinned ? pinned.offsetHeight : innerHeight)));
+      const away = r.bottom < -200 || r.top > innerHeight + 200;
+      if (away && now === to) { running = false; return; }
+      now = now === null || away ? to : now + (to - now) * (1 - Math.exp(-clamp(time - last, 0, 50) / 70));
+      if (Math.abs(to - now) < 0.0005) now = to;
+      last = time;
+      running = now !== to;
+      draw(now, r);
+      if (running) requestAnimationFrame(run);
     };
-    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(run); } };
+    const queue = () => { if (!running) { running = true; last = performance.now() - 16; requestAnimationFrame(run); } };
     addEventListener('scroll', queue, { passive: true });
     addEventListener('resize', queue);
-    run();
+    run(performance.now());
   }
 
   function reveal() {
@@ -225,5 +252,15 @@ const W = (() => {
     document.title = meta.title || `${groom.name} ♥ ${bride.name} 결혼합니다`;
   }
 
-  return { $, $$, el, at, calm, still, clamp, part, text, images, photo, placePhoto, calendar, accountList, saveCalendar, copy, onScroll, reveal, fill };
+  /** 저절로 열리는 장면: first 뒤에, 대표 사진이 준비되면(늦어도 3.5초) html에 go를 붙인다. cover를 누르면 바로 연다 */
+  async function openWhen(first, cover) {
+    if (still) return;
+    const go = () => root.classList.add('go');
+    cover.onclick = go;
+    const pause = (ms) => new Promise((r) => { setTimeout(r, ms); });
+    await Promise.all([first(pause), Promise.race([$('[data-hero]').decode().catch(() => {}), pause(3500)])]);
+    go();
+  }
+
+  return { openWhen, $, $$, el, at, calm, still, clamp, part, text, images, photo, placePhoto, calendar, accountList, parents, saveCalendar, copy, onScroll, reveal, fill };
 })();

@@ -1,27 +1,34 @@
 {
   "version": 2,
-  "revision": "mxz2bc0c",
+  "revision": "mxzubbge",
   "form": {
     "design": "petal",
     "theme": "a",
     "accent": "",
     "useCurtain": true,
     "groom": {
-      "name": "김하망",
+      "name": "망",
       "nameEn": "Kim Hamang",
       "father": "김아빠",
       "mother": "김엄마",
       "fatherDeceased": false,
-      "motherDeceased": false
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": ""
     },
     "bride": {
-      "name": "이하망",
+      "name": "하",
       "nameEn": "",
       "father": "이아빠",
-      "mother": "이엄마",
-      "fatherDeceased": true,
-      "motherDeceased": false
+      "mother": "",
+      "fatherDeceased": false,
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": ""
     },
+    "deceasedMark": "hanja",
     "date": "2027-05-15",
     "time": "14:00",
     "venue": "하망웨딩홀 \"본관\" <3층>",
@@ -40,7 +47,7 @@
           "role": "신랑",
           "name": "김하망",
           "bank": "하망은행",
-          "number": "000-0000-0000"
+          "number": "123-0000-0000"
         }
       ],
       "bride": []

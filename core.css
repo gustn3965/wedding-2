@@ -1,6 +1,8 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+/* 고른 색과 이름이 들어가기 전에는 보여주지 않는다 */
+html:not([data-theme]) body { visibility: hidden; }
 img { display: block; max-width: 100%; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 a { color: inherit; }
@@ -9,8 +11,10 @@ ul { list-style: none; padding: 0; }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 [data-t="greeting"], [data-t="story"] { white-space: pre-line; }
+.parents .mum svg, .mum svg { position: static !important; display: inline-block; width: 1.2em !important; height: 1.2em !important; vertical-align: -.22em; } /* 디자인이 배경 svg에 준 크기를 받지 않게 */
 .map-photo { display: block; width: 100%; } .map-photo img { width: 100%; height: auto; }
-html.still .open { height: 100vh; height: 100svh; } html.still .hint { display: none; }
+/* 스크롤로 여는 장면(.stage)이 있는 디자인만 한 화면으로 줄인다 */
+html.still .open:has(.stage) { height: 100vh; height: 100svh; } html.still .hint { display: none; }
 .cal { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-variant-numeric: tabular-nums; }
 .acc li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
 .acc-who { display: block; }
