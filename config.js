@@ -61,18 +61,18 @@ const CONFIG = {
     "description": "2027년 5월 15일 토요일 오후 2시, 하망웨딩홀 \"본관\" <3층>"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=mxzubbge",
-    "groom": "images/hero/1.jpg?v=mxzubbge",
-    "bride": "images/hero/1.jpg?v=mxzubbge",
-    "location": "images/location/1.jpg?v=mxzubbge",
+    "hero": "images/hero/1.jpg?v=mxzuqyp5",
+    "groom": "images/hero/1.jpg?v=mxzuqyp5",
+    "bride": "images/hero/1.jpg?v=mxzuqyp5",
+    "location": "images/location/1.jpg?v=mxzuqyp5",
     "story": [
-      "images/story/1.jpg?v=mxzubbge",
-      "images/story/2.jpg?v=mxzubbge"
+      "images/story/1.jpg?v=mxzuqyp5",
+      "images/story/2.jpg?v=mxzuqyp5"
     ],
     "gallery": [
-      "images/gallery/1.jpg?v=mxzubbge",
-      "images/gallery/2.jpg?v=mxzubbge",
-      "images/gallery/3.jpg?v=mxzubbge"
+      "images/gallery/1.jpg?v=mxzuqyp5",
+      "images/gallery/2.jpg?v=mxzuqyp5",
+      "images/gallery/3.jpg?v=mxzuqyp5"
     ]
   }
 };
